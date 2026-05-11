@@ -1,0 +1,31 @@
+# Level 2 - Task 2 : Cuisine Combination Analysis
+
+## Objective
+Analyze the most common cuisine combinations served by restaurants and their ratings.
+
+## Tasks Performed
+- Identified the most frequent cuisine combinations in the dataset.
+- Calculated average ratings for different cuisine combinations.
+- Analyzed whether certain cuisine combinations receive higher ratings.
+
+## Libraries Used
+- Pandas
+- Matplotlib
+
+## Conclusion
+This analysis helps understand popular cuisine pairings and their impact on restaurant ratings.# Level 2 - Task 2 : Cuisine Combination Analysis
+
+## Objective
+Analyze the most common cuisine combinations served by restaurants and their ratings.
+
+## Tasks Performed
+- Identified the most frequent cuisine combinations in the dataset.
+- Calculated average ratings for different cuisine combinations.
+- Analyzed whether certain cuisine combinations receive higher ratings.
+
+## Libraries Used
+- Pandas
+- Matplotlib
+
+## Conclusion
+This analysis helps understand popular cuisine pairings and their impact on restaurant ratings.
